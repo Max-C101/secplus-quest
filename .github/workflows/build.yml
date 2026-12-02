@@ -14,6 +14,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Build web app bundle
+        run: python3 web/build.py
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin

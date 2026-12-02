@@ -7,3 +7,5 @@ local.properties
 # Signing keys never belong in the repo
 *.keystore
 *.jks
+web/dist/
+node_modules/
